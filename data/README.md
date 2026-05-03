@@ -1,0 +1,1 @@
+This is an end-to-end data pipeline tracking IPL statistics. It features a relational SQL database, a Python script for data extraction, and an interactive Power BI dashboard.
